@@ -1,0 +1,100 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+html,body{
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+:root{
+    --login-color:#051747;
+    --signup-color:#8E31E1;
+    --btn-color:#053245;
+}
+a{
+    display:inline-block;
+    text-decoration:none;
+}
+.authentication{
+    width:100%;
+    max-width:949px;
+    height:800px;
+    display:flex;
+    border:1px solid black;
+    margin: 0 auto;
+}
+/* /Login Page CSS/ */
+.login{
+    background: var(--login-color);
+    width:482px;
+    padding:25px;
+    display:flex;
+    flex-direction:column;
+}
+.brand-logo{
+    margin-bottom:105px;
+}
+.welcome{
+    text-align: center;
+    color:white;
+}
+.welcome-title{
+    font-size:30px;
+    font-weight:500;
+    margin-bottom:29px;
+}
+ p{
+    font-size: 18px;
+    text-transform: capitalize;
+    margin-bottom:29px;
+}
+.login-button{
+    padding:16px 29px;
+    width:fit-content;
+    background: white;
+    border-radius:37px;
+}
+/* /Sign Up  Page CSS/ */
+.signup{
+    background:var(--signup-color);
+    padding:25px;
+    width:482px;
+    display:flex;
+    flex-direction: column;
+}
+.signup-title{
+    padding:100px;
+    color:white;
+}
+.signup p{
+    color:white;
+    text-align:center;
+    margin-bottom:70px;
+}
+form{
+    display:flex;
+    flex-direction:column;
+    width:100%;
+    max-width:392px;
+
+}
+.input-row{
+    display:flex;
+    align-items:center;
+    background:rgba( 192, 242, 245, 10%);
+    padding:17px 18px;
+    border-radius:7px;
+    border: 1px solid white;
+    margin-bottom:24px;
+}
+.signup-btn{
+    margin: 0 auto;
+}
+.sign-button{
+    padding:16px 29px;
+    background:var(--btn-color);
+    color:white;
+    border-radius:37px;
+    border:1px solid white;
+}
